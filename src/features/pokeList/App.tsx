@@ -1,12 +1,12 @@
 import './App.css'
 import { useEffect, useState } from "react";
-import pokeApi from "./pokeApi";
-import pokemon from "./pokeDetail";
-import speciesType from './speciesType';
-import PokeCard from './PokeCard';
-import PokeAbstractCard from './PokeAbstractCard';
+import pokeApi from "../../lib/pokeApi";
+import pokemon from "../../types/pokeDetail";
+import speciesType from '../../types/speciesType';
+import PokeCard from './components/PokeCard';
+import PokeAbstractCard from './components/PokeAbstractCard';
 import axios from 'axios';
-import MenuComponent from './MenuComponent';
+import MenuComponent from './components/MenuComponent';
 
 const App = () => {
   const [pokemon, setPokemon] = useState<pokemon | null>(null);
