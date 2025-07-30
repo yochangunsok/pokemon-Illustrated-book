@@ -1,5 +1,5 @@
 import { Button, Card, CardActions, CardContent, Typography } from "@mui/material";
-import pokemon from "./pokeDetail";
+import pokemon from "../../../types/pokeDetail";
 import { useState } from "react";
 
 

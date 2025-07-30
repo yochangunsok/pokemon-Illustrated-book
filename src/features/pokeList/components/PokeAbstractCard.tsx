@@ -1,5 +1,5 @@
 import { Card, CardContent, Typography } from "@mui/material";
-import pokemon from "./pokeDetail";
+import pokemon from "../../../types/pokeDetail";
 
 
 const PokeAbstractCard = (props: { pokemon: pokemon }) => {
