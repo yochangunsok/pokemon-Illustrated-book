@@ -2,8 +2,9 @@ import * as React from 'react';
 import Button from '@mui/material/Button';
 import Menu from '@mui/material/Menu';
 import MenuItem from '@mui/material/MenuItem';
+import { AreaNo } from '../../../types/types';
 
-export default function BasicMenu(props: { event: (aeraName: string) => void }) {
+export default function BasicMenu(props: { event: (aeraName: AreaNo) => void }) {
     const [anchorEl, setAnchorEl] = React.useState<null | HTMLElement>(null);
     const open = Boolean(anchorEl);
     const handleClick = (event: React.MouseEvent<HTMLButtonElement>) => {
@@ -13,7 +14,7 @@ export default function BasicMenu(props: { event: (aeraName: string) => void }) 
         setAnchorEl(null);
     };
 
-    const clickEvent = (aeraName: string) => {
+    const clickEvent = (aeraName: AreaNo) => {
         handleClose();
         props.event(aeraName);
     }
